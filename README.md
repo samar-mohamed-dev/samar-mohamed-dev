@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Samar Mohamed 👋
 
-<!--
-**samar-mohamed-dev/samar-mohamed-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Web Developer
 
-Here are some ideas to get you started:
+I am passionate about building modern web applications and continuously improving my development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+- HTML
+- CSS
+- JavaScript
+- React
+- Node.js
+- Git
+- GitHub
+
+## 📚 Currently Learning
+- Advanced JavaScript
+- React Development
+- Backend Development
+
+## 🌍 Career Goal
+Seeking opportunities as a Full Stack Web Developer and aiming to grow in international tech environments.
